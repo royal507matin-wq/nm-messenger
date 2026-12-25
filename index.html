@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#171321"><meta name="description" content="فضای خصوصی و عاشقانه Miki و NAZI">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+  <title>Miki ❤️ NAZI</title>
+</head>
+<body>
+  <div class="ambient a1"></div><div class="ambient a2"></div>
+  <main class="shell">
+    <header class="topbar"><a class="brand" href="#home"><span class="brand-mark">M<span>♥</span>N</span><span>our little universe<small>فقط برای ما دو نفر</small></span></a><div class="top-actions"><button id="langBtn" class="ghost" type="button">EN</button><button id="themeBtn" class="icon-btn" type="button" aria-label="تغییر پوسته">☼</button></div></header>
+    <section id="authView" class="auth-view panel">
+      <div class="eyebrow" data-i18n="private">PRIVATE SPACE · 01</div><div class="hero-heart">♥</div>
+      <h1 data-i18n="welcome">یه دنیای کوچیک، فقط برای ما</h1><p class="muted" data-i18n="welcomeSub">جایی برای حرف‌ها، قلب‌ها و خاطره‌هایی که مال خودمونه.</p>
+      <div class="auth-tabs"><button id="loginTab" class="tab active" data-i18n="login">ورود</button><button id="signupTab" class="tab" data-i18n="signup">ساخت حساب</button></div>
+      <form id="authForm" class="form"><label><span data-i18n="email">ایمیل</span><input id="email" type="email" autocomplete="email" required placeholder="you@example.com"></label><label><span data-i18n="password">رمز عبور</span><input id="password" type="password" autocomplete="current-password" minlength="6" required placeholder="••••••••"></label><button class="primary" type="submit" id="authSubmit" data-i18n="login">ورود</button></form>
+      <p id="authNote" class="notice" role="status">برای شروع، تنظیمات اتصال Supabase را در فایل config.js وارد کن.</p>
+    </section>
+    <section id="setupView" class="panel hidden">
+      <div class="eyebrow" data-i18n="coupleSpace">YOUR PRIVATE SPACE</div><h2 data-i18n="connectTitle">فضای دونفره‌تون رو بسازید</h2><p class="muted" data-i18n="connectSub">یکی از شما فضا رو می‌سازه و کدش رو برای نفر دوم می‌فرسته.</p>
+      <div class="setup-grid"><button id="createRoom" class="primary" data-i18n="createRoom">ساخت فضای جدید</button><div class="join-box"><input id="roomCode" maxlength="8" autocomplete="off" placeholder="کد ۸ رقمی"><button id="joinRoom" class="secondary" data-i18n="joinRoom">ورود با کد</button></div></div><p id="setupNote" class="notice" role="status"></p><button id="logoutSetup" class="text-btn" data-i18n="logout">خروج از حساب</button>
+    </section>
+    <section id="appView" class="hidden">
+      <section class="love-card panel" id="home"><div class="love-top"><span class="eyebrow" data-i18n="since">TOGETHER SINCE</span><button id="copyCode" class="code-chip" title="کپی کد"><span data-i18n="roomCode">کد فضا</span> <b id="roomCodeLabel">--------</b> ⧉</button></div><div class="couple-names"><span>Miki<span class="name-heart">❤️</span></span><i>∞</i><span>NAZI<span class="name-heart">🩶</span></span></div><div class="counter"><div><strong id="days">0</strong><small data-i18n="days">روز</small></div><div><strong id="hours">00</strong><small data-i18n="hours">ساعت</small></div><div><strong id="minutes">00</strong><small data-i18n="minutes">دقیقه</small></div><div><strong id="seconds">00</strong><small data-i18n="seconds">ثانیه</small></div></div><p class="since-line" data-i18n="sinceLine">از ۱۸ خرداد ۱۴۰۵، قصه‌ی ما ادامه داره.</p></section>
+      <nav class="tabs-nav"><button class="nav-tab active" data-tab="chat">♡ <span data-i18n="chat">گفت‌وگو</span></button><button class="nav-tab" data-tab="memories">✧ <span data-i18n="memories">خاطره‌ها</span></button><button class="nav-tab" data-tab="settings">⚙ <span data-i18n="settings">تنظیمات</span></button></nav>
+      <section id="chatPanel" class="panel content-panel"><div class="section-heading"><div><div class="eyebrow" data-i18n="ourTalk">OUR LITTLE TALKS</div><h2 data-i18n="chatTitle">حرف‌های دوتایی</h2></div><span class="live-dot" data-i18n="live">آنلاین</span></div><div id="messages" class="messages"><div class="empty-state" data-i18n="emptyChat">اولین پیام قشنگ رو تو بفرست…</div></div><form id="messageForm" class="composer"><button type="button" id="heartBtn" class="heart-send" aria-label="ارسال قلب">♥</button><input id="messageInput" maxlength="2000" placeholder="یه چیزی بنویس…" data-i18n-placeholder="writeMessage" autocomplete="off"><button class="send-btn" type="submit" data-i18n="send">ارسال</button></form></section>
+      <section id="memoriesPanel" class="panel content-panel hidden"><div class="section-heading"><div><div class="eyebrow">OUR TIME CAPSULE</div><h2 data-i18n="memoryTitle">جعبه خاطرات</h2></div><span>✧</span></div><form id="memoryForm" class="memory-form"><input id="memoryInput" maxlength="500" required placeholder="یه خاطره رو ثبت کن…" data-i18n-placeholder="writeMemory"><button class="primary" type="submit" data-i18n="save">ثبت خاطره</button></form><div id="memories" class="memory-list"><div class="empty-state" data-i18n="emptyMemory">هنوز خاطره‌ای ثبت نشده.</div></div></section>
+      <section id="settingsPanel" class="panel content-panel hidden"><div class="section-heading"><div><div class="eyebrow">YOUR SPACE</div><h2 data-i18n="settingsTitle">تنظیمات فضای ما</h2></div></div><div class="setting-row"><div><b data-i18n="account">حساب کاربری</b><small id="accountEmail"></small></div><button id="logoutBtn" class="secondary" data-i18n="logout">خروج</button></div><div class="setting-row"><div><b data-i18n="anniversary">تاریخ شروع رابطه</b><small>8 June 2026 · 18 Khordad 1405</small></div><span class="setting-value">♥</span></div><div class="setting-row"><div><b data-i18n="privacy">حریم خصوصی</b><small data-i18n="privacyText">پیام‌ها فقط برای اعضای همین فضای دونفره قابل مشاهده‌اند.</small></div><span>🔒</span></div><p class="notice" id="appNote" role="status"></p></section>
+      <footer class="footer">made with <span>♥</span> for Miki & NAZI</footer>
+    </section>
+  </main>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="app.js"></script>
+</body></html>
